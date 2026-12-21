@@ -1,0 +1,453 @@
+{
+ "all": {
+  "filters": {},
+  "summary": {
+   "total_sales": 10102484.87,
+   "invoices": 60016,
+   "avg_invoice": 168.33,
+   "target_achievement": 0.928,
+   "employees": 9,
+   "work_hours": 18734.06,
+   "overtime_hours": 1066.11,
+   "work_days": 2224,
+   "attendance_rate": 0.975,
+   "sales_per_hour": 539.26,
+   "avg_rating": 4.38,
+   "status_counts": {
+    "present": 1975,
+    "late": 176,
+    "off": 939,
+    "absent": 57,
+    "missing_punch": 73,
+    "leave": 65
+   },
+   "violations": 306,
+   "missing_punches": 73,
+   "absences": 57
+  },
+  "monthly": [
+   {
+    "month": "2025-01",
+    "sales": 933344.27,
+    "invoices": 5531
+   },
+   {
+    "month": "2025-02",
+    "sales": 797592.85,
+    "invoices": 4732
+   },
+   {
+    "month": "2025-03",
+    "sales": 946986.43,
+    "invoices": 5610
+   },
+   {
+    "month": "2025-04",
+    "sales": 758412.24,
+    "invoices": 4521
+   },
+   {
+    "month": "2025-05",
+    "sales": 832635.64,
+    "invoices": 4971
+   },
+   {
+    "month": "2025-06",
+    "sales": 778809.32,
+    "invoices": 4656
+   },
+   {
+    "month": "2025-07",
+    "sales": 801544.36,
+    "invoices": 4747
+   },
+   {
+    "month": "2025-08",
+    "sales": 841312.4,
+    "invoices": 5008
+   },
+   {
+    "month": "2025-09",
+    "sales": 820941.89,
+    "invoices": 4865
+   },
+   {
+    "month": "2025-10",
+    "sales": 874680.04,
+    "invoices": 5208
+   },
+   {
+    "month": "2025-11",
+    "sales": 782105.75,
+    "invoices": 4664
+   },
+   {
+    "month": "2025-12",
+    "sales": 934119.68,
+    "invoices": 5503
+   }
+  ],
+  "by_site": [
+   {
+    "site_id": "S2",
+    "sales": 3405680.79
+   },
+   {
+    "site_id": "S1",
+    "sales": 2389149.56
+   },
+   {
+    "site_id": "S3",
+    "sales": 2261464.23
+   },
+   {
+    "site_id": "S4",
+    "sales": 2046190.29
+   }
+  ],
+  "top_employees": [
+   {
+    "employee_id": "EMP01",
+    "sales": 1268137.15,
+    "invoices": 7608,
+    "avg_invoice": 166.68,
+    "target_achievement": 1.042
+   },
+   {
+    "employee_id": "EMP07",
+    "sales": 1208274.8,
+    "invoices": 7211,
+    "avg_invoice": 167.56,
+    "target_achievement": 0.9967
+   },
+   {
+    "employee_id": "EMP02",
+    "sales": 1196307.87,
+    "invoices": 7063,
+    "avg_invoice": 169.38,
+    "target_achievement": 0.9947
+   },
+   {
+    "employee_id": "EMP09",
+    "sales": 1125864.04,
+    "invoices": 6737,
+    "avg_invoice": 167.12,
+    "target_achievement": 0.9361
+   },
+   {
+    "employee_id": "EMP05",
+    "sales": 1121012.41,
+    "invoices": 6657,
+    "avg_invoice": 168.4,
+    "target_achievement": 0.9284
+   }
+  ]
+ },
+ "employee_emp03": {
+  "filters": {
+   "employee_id": "EMP03"
+  },
+  "summary": {
+   "total_sales": 1053189.43,
+   "invoices": 6221,
+   "avg_invoice": 169.3,
+   "target_achievement": 0.8757,
+   "employees": 1,
+   "work_hours": 2044.26,
+   "overtime_hours": 122.56,
+   "work_days": 242,
+   "attendance_rate": 0.9603,
+   "sales_per_hour": 515.19,
+   "avg_rating": 4.38,
+   "status_counts": {
+    "present": 213,
+    "late": 22,
+    "off": 105,
+    "absent": 10,
+    "missing_punch": 7,
+    "leave": 8
+   },
+   "violations": 39,
+   "missing_punches": 7,
+   "absences": 10
+  },
+  "monthly": [
+   {
+    "month": "2025-01",
+    "sales": 91356.49,
+    "invoices": 521
+   },
+   {
+    "month": "2025-02",
+    "sales": 76203.61,
+    "invoices": 467
+   },
+   {
+    "month": "2025-03",
+    "sales": 68425.26,
+    "invoices": 412
+   },
+   {
+    "month": "2025-04",
+    "sales": 80820.15,
+    "invoices": 482
+   },
+   {
+    "month": "2025-05",
+    "sales": 101393.6,
+    "invoices": 611
+   },
+   {
+    "month": "2025-06",
+    "sales": 96145.99,
+    "invoices": 562
+   },
+   {
+    "month": "2025-07",
+    "sales": 88956.3,
+    "invoices": 518
+   },
+   {
+    "month": "2025-08",
+    "sales": 93657.26,
+    "invoices": 547
+   },
+   {
+    "month": "2025-09",
+    "sales": 88187.67,
+    "invoices": 520
+   },
+   {
+    "month": "2025-10",
+    "sales": 88316.19,
+    "invoices": 514
+   },
+   {
+    "month": "2025-11",
+    "sales": 80694.0,
+    "invoices": 479
+   },
+   {
+    "month": "2025-12",
+    "sales": 99032.91,
+    "invoices": 588
+   }
+  ],
+  "by_site": [
+   {
+    "site_id": "S3",
+    "sales": 1053189.43
+   }
+  ],
+  "top_employees": [
+   {
+    "employee_id": "EMP03",
+    "sales": 1053189.43,
+    "invoices": 6221,
+    "avg_invoice": 169.3,
+    "target_achievement": 0.8757
+   }
+  ]
+ },
+ "site_s2_march": {
+  "filters": {
+   "site_id": "S2",
+   "month": 3
+  },
+  "summary": {
+   "total_sales": 339130.01,
+   "invoices": 1998,
+   "avg_invoice": 169.73,
+   "target_achievement": 1.0605,
+   "employees": 3,
+   "work_hours": 558.73,
+   "overtime_hours": 25.75,
+   "work_days": 67,
+   "attendance_rate": 1.0,
+   "sales_per_hour": 606.97,
+   "avg_rating": 4.43,
+   "status_counts": {
+    "present": 60,
+    "late": 6,
+    "off": 26,
+    "absent": 0,
+    "missing_punch": 1,
+    "leave": 0
+   },
+   "violations": 7,
+   "missing_punches": 1,
+   "absences": 0
+  },
+  "monthly": [
+   {
+    "month": "2025-03",
+    "sales": 339130.01,
+    "invoices": 1998
+   }
+  ],
+  "by_site": [
+   {
+    "site_id": "S2",
+    "sales": 339130.01
+   }
+  ],
+  "top_employees": [
+   {
+    "employee_id": "EMP02",
+    "sales": 123962.98,
+    "invoices": 721,
+    "avg_invoice": 171.93,
+    "target_achievement": 1.1293
+   },
+   {
+    "employee_id": "EMP09",
+    "sales": 116491.99,
+    "invoices": 693,
+    "avg_invoice": 168.1,
+    "target_achievement": 1.0612
+   },
+   {
+    "employee_id": "EMP06",
+    "sales": 98675.04,
+    "invoices": 584,
+    "avg_invoice": 168.96,
+    "target_achievement": 0.9845
+   }
+  ]
+ },
+ "q2_range": {
+  "filters": {
+   "date_from": "2025-04-01",
+   "date_to": "2025-06-30"
+  },
+  "summary": {
+   "total_sales": 2369857.2,
+   "invoices": 14148,
+   "avg_invoice": 167.5,
+   "target_achievement": 0.8995,
+   "employees": 9,
+   "work_hours": 4555.47,
+   "overtime_hours": 277.53,
+   "work_days": 538,
+   "attendance_rate": 0.9746,
+   "sales_per_hour": 520.22,
+   "avg_rating": 4.39,
+   "status_counts": {
+    "present": 486,
+    "late": 34,
+    "off": 234,
+    "absent": 14,
+    "missing_punch": 18,
+    "leave": 33
+   },
+   "violations": 66,
+   "missing_punches": 18,
+   "absences": 14
+  },
+  "monthly": [
+   {
+    "month": "2025-04",
+    "sales": 758412.24,
+    "invoices": 4521
+   },
+   {
+    "month": "2025-05",
+    "sales": 832635.64,
+    "invoices": 4971
+   },
+   {
+    "month": "2025-06",
+    "sales": 778809.32,
+    "invoices": 4656
+   }
+  ],
+  "by_site": [
+   {
+    "site_id": "S2",
+    "sales": 811319.33
+   },
+   {
+    "site_id": "S1",
+    "sales": 571805.33
+   },
+   {
+    "site_id": "S3",
+    "sales": 532446.86
+   },
+   {
+    "site_id": "S4",
+    "sales": 454285.68
+   }
+  ],
+  "top_employees": [
+   {
+    "employee_id": "EMP02",
+    "sales": 309134.27,
+    "invoices": 1821,
+    "avg_invoice": 169.76,
+    "target_achievement": 0.9965
+   },
+   {
+    "employee_id": "EMP01",
+    "sales": 291113.23,
+    "invoices": 1762,
+    "avg_invoice": 165.22,
+    "target_achievement": 1.0338
+   },
+   {
+    "employee_id": "EMP05",
+    "sales": 280692.1,
+    "invoices": 1682,
+    "avg_invoice": 166.88,
+    "target_achievement": 0.9048
+   },
+   {
+    "employee_id": "EMP03",
+    "sales": 278359.74,
+    "invoices": 1655,
+    "avg_invoice": 168.19,
+    "target_achievement": 0.8973
+   },
+   {
+    "employee_id": "EMP09",
+    "sales": 268219.26,
+    "invoices": 1622,
+    "avg_invoice": 165.36,
+    "target_achievement": 0.8646
+   }
+  ]
+ },
+ "empty": {
+  "filters": {
+   "employee_id": "EMP01",
+   "site_id": "S4"
+  },
+  "summary": {
+   "total_sales": 0.0,
+   "invoices": 0,
+   "avg_invoice": null,
+   "target_achievement": null,
+   "employees": 0,
+   "work_hours": 0.0,
+   "overtime_hours": 0.0,
+   "work_days": 0,
+   "attendance_rate": null,
+   "sales_per_hour": null,
+   "avg_rating": null,
+   "status_counts": {
+    "present": 0,
+    "late": 0,
+    "off": 0,
+    "absent": 0,
+    "missing_punch": 0,
+    "leave": 0
+   },
+   "violations": 0,
+   "missing_punches": 0,
+   "absences": 0
+  },
+  "monthly": [],
+  "by_site": [],
+  "top_employees": []
+ }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Performance Analytics Dashboard | Ahmed Aljabri</title>
+  <meta name="description" content="Bilingual web edition of the Employee Performance Analytics Dashboard: sales, targets, attendance, working hours and employee comparisons.">
+  <meta name="author" content="Ahmed Aljabri">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect x="3" y="16" width="5" height="12" rx="1.5"/><rect x="11" y="10" width="5" height="18" rx="1.5"/><rect x="19" y="4" width="5" height="24" rx="1.5"/><circle cx="27.5" cy="8" r="2.5"/></svg>
+        </span>
+        <div>
+          <h1 data-i18n="title">Employee Performance Analytics</h1>
+          <p class="brand__sub" data-i18n="subtitle">Sales, targets, attendance and working hours in one view</p>
+        </div>
+      </div>
+      <div class="masthead__actions">
+        <span class="badge" data-i18n="sample_badge" title="">Synthetic sample data</span>
+        <button id="lang-toggle" class="btn btn--ghost" type="button" lang="ar">العربية</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="filters" aria-label="Filters" data-i18n-aria="filters">
+      <label><span data-i18n="f_employee">Employee</span>
+        <select id="f-employee"></select></label>
+      <label><span data-i18n="f_site">Site</span>
+        <select id="f-site"></select></label>
+      <label><span data-i18n="f_month">Month</span>
+        <select id="f-month"></select></label>
+      <label><span data-i18n="f_from">From</span>
+        <input id="f-from" type="date" min="2025-01-01" max="2025-12-31" value="2025-01-01"></label>
+      <label><span data-i18n="f_to">To</span>
+        <input id="f-to" type="date" min="2025-01-01" max="2025-12-31" value="2025-12-31"></label>
+      <button id="f-reset" class="btn" type="button" data-i18n="reset">Reset</button>
+      <p class="filters__scope" id="scope" aria-live="polite"></p>
+    </section>
+
+    <div id="state" class="state" role="status">
+      <span class="spinner" aria-hidden="true"></span><span data-i18n="loading">Loading data…</span>
+    </div>
+
+    <div id="app" hidden>
+      <nav class="tabs" role="tablist" aria-label="Views">
+        <button role="tab" id="tab-perf" aria-controls="view-perf" aria-selected="true" data-i18n="tab_perf">Performance overview</button>
+        <button role="tab" id="tab-att" aria-controls="view-att" aria-selected="false" tabindex="-1" data-i18n="tab_att">Attendance &amp; operations</button>
+      </nav>
+
+      <section id="view-perf" role="tabpanel" aria-labelledby="tab-perf">
+        <div class="kpis" id="kpis-perf"></div>
+        <div class="grid grid--2-1">
+          <article class="card">
+            <header class="card__head"><h2 data-i18n="c_monthly">Monthly sales</h2><p data-i18n="c_monthly_note">Hover a bar for invoices and average invoice</p></header>
+            <div class="chart" id="ch-monthly"></div>
+          </article>
+          <article class="card">
+            <header class="card__head"><h2 data-i18n="c_site">Sales by site</h2></header>
+            <div class="chart chart--list" id="ch-site"></div>
+            <h3 class="sub-head" data-i18n="c_site_target">Target achievement by site</h3>
+            <div class="chart chart--list" id="ch-site-target"></div>
+          </article>
+        </div>
+        <article class="card">
+          <header class="card__head"><h2 data-i18n="c_daily">Daily sales</h2><p data-i18n="c_daily_note">Total across the selected employees</p></header>
+          <div class="chart chart--wide" id="ch-daily"></div>
+        </article>
+        <article class="card">
+          <header class="card__head"><h2 data-i18n="c_score">Employee scorecard</h2><p data-i18n="c_score_note">Click a column to sort. Click a name to focus on that employee.</p></header>
+          <div class="table-wrap"><table class="table" id="tbl-score"></table></div>
+        </article>
+      </section>
+
+      <section id="view-att" role="tabpanel" aria-labelledby="tab-att" hidden>
+        <div class="kpis" id="kpis-att"></div>
+        <div class="grid grid--1-1">
+          <article class="card">
+            <header class="card__head"><h2 data-i18n="c_status">Day status breakdown</h2><p data-i18n="c_status_note">Every scheduled and rest day in the selection</p></header>
+            <div class="chart chart--list" id="ch-status"></div>
+          </article>
+          <article class="card">
+            <header class="card__head"><h2 data-i18n="c_viol">Violations by month</h2><p data-i18n="c_viol_note">Lateness, unexcused absence and missing punches</p></header>
+            <div class="chart" id="ch-viol"></div>
+          </article>
+        </div>
+        <article class="card">
+          <header class="card__head card__head--row">
+            <div><h2 data-i18n="c_records">Attendance records</h2><p id="rec-count"></p></div>
+            <label class="inline"><span data-i18n="f_status">Status</span><select id="f-status"></select></label>
+          </header>
+          <div class="table-wrap"><table class="table table--dense" id="tbl-records"></table></div>
+          <div class="pager">
+            <button class="btn" id="pg-prev" type="button" data-i18n="prev">Previous</button>
+            <span id="pg-info"></span>
+            <button class="btn" id="pg-next" type="button" data-i18n="next">Next</button>
+          </div>
+        </article>
+      </section>
+    </div>
+    <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer_data">All figures come from a synthetic sample dataset generated for this public demo. The original report runs on private operational data in Power BI.</p>
+    <p><span data-i18n="footer_by">Built by</span> <strong data-i18n="author">Ahmed Aljabri</strong> · <a href="https://github.com/AAhmed339/Employee-Performance-Analytics-Dashboard">GitHub</a> · <a href="https://aahmed339.github.io" data-i18n="portfolio">Portfolio</a></p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

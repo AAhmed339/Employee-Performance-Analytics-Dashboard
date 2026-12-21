@@ -1,0 +1,6 @@
+{
+  "name": "employee-performance-web",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/kpis.test.mjs" }
+}
