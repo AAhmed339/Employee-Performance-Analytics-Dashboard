@@ -2,7 +2,7 @@
 
 **English** | [العربية](README.ar.md)
 
-A Power BI dashboard for tracking sales, target achievement, attendance, working hours and overtime per employee and per site, with a bilingual web edition that runs the same KPIs on a public sample dataset.
+A Power BI dashboard for tracking sales, target achievement, attendance, working hours and overtime per employee and per site, with a bilingual web edition that runs the same KPIs on a public synthetic sample dataset.
 
 [![CI](https://github.com/AAhmed339/Employee-Performance-Analytics-Dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/AAhmed339/Employee-Performance-Analytics-Dashboard/actions/workflows/ci.yml)
 
@@ -25,7 +25,7 @@ Branch managers usually keep sales in the point-of-sale system and attendance in
 
 | Part | Description |
 |------|-------------|
-| Power BI report | The original two-page Arabic report (Performance overview, Attendance & operations). The `.pbix` file and its data are private; a preview is below. |
+| Power BI report | The original two-page Arabic report (Performance overview, Attendance & operations), developed using simulated operational data. The `.pbix` file and its source dataset are not publicly available; a preview is below. |
 | Web edition (`web/`) | A dependency-free HTML/JS dashboard in English and Arabic (RTL), deployed on GitHub Pages. |
 | Analytics package (`analytics/epa/`) | Python code that generates the sample dataset and defines every KPI. |
 | Sample data (`data/sample/`) | 3,285 synthetic daily records: 9 employees, 4 sites, calendar year 2025. |
@@ -37,7 +37,7 @@ Branch managers usually keep sales in the point-of-sale system and attendance in
 
 ![Power BI report preview](assets/powerbi-dashboard-preview.png)
 
-The Power BI report itself is not published, so it was not re-run for this update. The image above is the author's preview of the report.
+The Power BI report itself is not published, so it was not re-run for this update. The image above is the author's preview of the report, developed using simulated data for analytical and demonstration purposes.
 
 ### Web edition
 
@@ -49,7 +49,7 @@ The Power BI report itself is not published, so it was not re-run for this updat
 |---|---|
 | ![Arabic overview](assets/screenshots/overview-ar.png) | ![Mobile view](assets/screenshots/mobile-ar.png) |
 
-All web screenshots were captured from the running web edition with the sample data.
+All web screenshots were captured from the running web edition with the synthetic sample data.
 
 ## Main features
 
@@ -79,9 +79,11 @@ The same definitions are implemented in `analytics/epa/kpis.py` and `web/kpis.js
 
 ## Dataset
 
-**Power BI report:** built on private operational data (sales, time-clock and shift records), which is not published.
+**Power BI report:** Built using simulated operational data covering sales, attendance, working hours, shifts and employee performance for analytical and demonstration purposes.
 
-**Web edition:** uses a synthetic dataset created by `analytics/epa/generate.py` with a fixed seed, so it is identical on every run. It mirrors the structure of the real report: employees, sites, morning and evening shifts, daily attendance status, check-in/out times, invoices, sales, daily targets and ratings. Names and sites are invented. No figure in the web edition describes a real employee or business.
+**Web edition:** Uses a synthetic dataset created by `analytics/epa/generate.py` with a fixed seed, so it is identical on every run. It mirrors the structure of the original Power BI report: employees, sites, morning and evening shifts, daily attendance status, check-in/out times, invoices, sales, daily targets and ratings.
+
+Names and sites in the web edition are fictional. All reported figures are used for demonstration purposes and do not represent actual employee performance or business operations.
 
 | File | Rows | Content |
 |------|------|---------|
@@ -91,9 +93,15 @@ The same definitions are implemented in `analytics/epa/kpis.py` and `web/kpis.js
 
 ## Findings
 
-**From the Power BI report preview (real data, full year 2025):** 9 employees generated about 10M in sales at 100.97% of target, with an average invoice of 152.88 and an average rating of 4.20. The team logged 21.48K working hours, including 282.79 overtime hours, over roughly 3K working days. The attendance page shows 22 violations, 51 missing punches and 63 absence days.
+**From the Power BI report preview (simulated data, full year 2025):** The dashboard illustrates the performance of 9 employees, with approximately 10M in sales at 100.97% of target, an average invoice value of 152.88 and an average performance rating of 4.20.
 
-**From the sample data (illustration only, not real results):** the views separate volume from efficiency. Central Branch has the highest sales because it has three employees, yet North Branch has the best target achievement (98.5%) and West Branch trails at 84.1%. One employee leads both on total sales (104.2% of target) and on sales per work hour (602.6). Violations make up 9.3% of all days, most of them late arrivals.
+The simulated team recorded 21.48K working hours, including 282.79 overtime hours, across approximately 3K working days. The attendance page illustrates 22 violations, 51 missing punches and 63 absence days.
+
+**From the synthetic sample data (illustrative results):** The views separate sales volume from operational efficiency. Central Branch has the highest sales because it has three employees, yet North Branch has the best target achievement (98.5%) and West Branch trails at 84.1%.
+
+One employee leads both on total sales (104.2% of target) and on sales per work hour (602.6). Violations make up 9.3% of recorded days, most of them late arrivals.
+
+These findings demonstrate the dashboard's capabilities in performance monitoring, KPI reporting, business intelligence and data-driven decision-making. They are illustrative results rather than actual business outcomes.
 
 ## Run it locally
 
